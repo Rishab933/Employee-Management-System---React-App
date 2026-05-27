@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+#taskcard::-webkit-scrollbar,
+#AdminPageTask::-webkit-scrollbar
+{
+    display: none;
+}
